@@ -1,3 +1,5 @@
 sauvegarde lhistorique et gestion du projet souvent des commandes de git 
 une paltforme en mettre les doucuments sur internet pour le sauvgarde et le partage  
 est une langage de programation qui permit dimplementer des mecanismes compleses sur une page web 
+Node.js est un environnement d’exécution JavaScript côté serveur.
+Il permet d’exécuter du code JavaScript en dehors d’un navigateur web, grâce au moteur V8 de Google Chrome 
